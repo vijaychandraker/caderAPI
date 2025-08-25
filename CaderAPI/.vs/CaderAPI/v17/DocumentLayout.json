@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\controllers\\blockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\controllers\\blockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\controllers\\districtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\controllers\\districtcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\models\\shg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\models\\shg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\models\\grampanchayat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\models\\grampanchayat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\data\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\data\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|c:\\users\\ql968pk\\source\\repos\\caderapi\\caderapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D79CFDB-3877-460F-8FA5-5B24F4B242D2}|CaderAPI\\CaderAPI.csproj|solutionrelative:caderapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlockController.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Controllers\\BlockController.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Controllers\\BlockController.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Controllers\\BlockController.cs*",
+              "RelativeToolTip": "CaderAPI\\Controllers\\BlockController.cs*",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAAgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:21:48.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Program.cs",
+              "RelativeToolTip": "CaderAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:11:18.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CaderAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\appsettings.json",
+              "RelativeToolTip": "CaderAPI\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T07:01:47.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Data\\DbHelper.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Data\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Data\\DbHelper.cs",
+              "RelativeToolTip": "CaderAPI\\Data\\DbHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:55:23.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DistrictController.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Controllers\\DistrictController.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Controllers\\DistrictController.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Controllers\\DistrictController.cs",
+              "RelativeToolTip": "CaderAPI\\Controllers\\DistrictController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:54:54.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Member.cs",
+              "RelativeToolTip": "CaderAPI\\Models\\Member.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:54:37.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shg.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Shg.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Models\\Shg.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Shg.cs",
+              "RelativeToolTip": "CaderAPI\\Models\\Shg.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:54:29.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Village.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Village.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Models\\Village.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Village.cs",
+              "RelativeToolTip": "CaderAPI\\Models\\Village.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:54:22.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Grampanchayat.cs",
+              "DocumentMoniker": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Grampanchayat.cs",
+              "RelativeDocumentMoniker": "CaderAPI\\Models\\Grampanchayat.cs",
+              "ToolTip": "C:\\Users\\QL968PK\\source\\repos\\CaderAPI\\CaderAPI\\Models\\Grampanchayat.cs",
+              "RelativeToolTip": "CaderAPI\\Models\\Grampanchayat.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:54:13.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

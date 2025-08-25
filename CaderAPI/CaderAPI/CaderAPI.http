@@ -1,0 +1,6 @@
+@CaderAPI_HostAddress = http://localhost:5188
+
+GET {{CaderAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
